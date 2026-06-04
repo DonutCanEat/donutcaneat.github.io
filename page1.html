@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>So Cheuk Hang - Home / Personal Info</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f9;
+            color: #333333;
+            line-height: 1.6;
+            padding-bottom: 50px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px 20px 20px;
+            background: linear-gradient(135deg, #e0eafc, #cfdef3);
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            color: #2c3e50;
+            margin-bottom: 5px;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #566573;
+            font-weight: 500;
+        }
+
+        .nav-bar {
+            display: flex;
+            justify-content: center;
+            background-color: #ffffff;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+            margin-bottom: 30px;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .nav-link {
+            padding: 12px 24px;
+            background-color: #f8f9fa;
+            color: #5a6b7c;
+            font-weight: 600;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: 1px solid #e2e8f0;
+            text-align: center;
+        }
+
+        .nav-link:hover {
+            background-color: #e2e8f0;
+            color: #2c3e50;
+        }
+
+        .nav-link.active {
+            background-color: #3498db;
+            color: #ffffff;
+            border-color: #3498db;
+            box-shadow: 0 4px 10px rgba(52, 152, 219, 0.3);
+        }
+
+        .tab-panel {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.04);
+            border: 1px solid #eef2f5;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .tab-panel {
+            animation: fadeIn 0.5s ease;
+        }
+
+        h2 {
+            color: #2c3e50;
+            font-size: 1.6rem;
+            margin-bottom: 25px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #eaf2f8;
+            position: relative;
+        }
+        
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -3px;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background-color: #3498db;
+        }
+
+        h3 {
+            color: #34495e;
+            font-size: 1.25rem;
+            margin-top: 20px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: #555555;
+        }
+
+        ul {
+            list-style-type: none;
+            margin-bottom: 20px;
+        }
+
+        ul li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 10px;
+            color: #555555;
+        }
+
+        ul li::before {
+            content: "•";
+            color: #3498db;
+            font-weight: bold;
+            font-size: 1.2rem;
+            position: absolute;
+            left: 0;
+            top: -2px;
+        }
+
+        .info-grid {
+            display: block;
+        }
+
+        .info-card {
+            background-color: #fcfdfd;
+            border-left: 4px solid #3498db;
+            padding: 15px 20px;
+            margin-bottom: 15px;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .info-card strong {
+            color: #2c3e50;
+            display: inline-block;
+            width: 120px;
+        }
+
+        .links-section {
+            margin-top: 25px;
+            background-color: #f4f9fd;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #e1f0fa;
+        }
+
+        .links-section a {
+            color: #3498db;
+            text-decoration: none;
+            font-weight: 600;
+            margin-right: 20px;
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .links-section a:hover {
+            text-decoration: underline;
+            color: #217dbb;
+        }
+
+        @media (max-width: 600px) {
+            .nav-bar {
+                flex-direction: column;
+            }
+            .nav-link {
+                width: 100%;
+            }
+            .tab-panel {
+                padding: 20px;
+            }
+            .info-card strong {
+                display: block;
+                width: auto;
+                margin-bottom: 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <header>
+            <h1>So Cheuk Hang</h1>
+            <p>Telecommunications & Networking Professional | Personal Portfolio & Planning Platform</p>
+        </header>
+
+        <div class="nav-bar">
+            <a href="page1.html" class="nav-link active">Home / Personal Info</a>
+            <a href="page2.html" class="nav-link">About Me</a>
+            <a href="page3.html" class="nav-link">Education</a>
+            <a href="page4.html" class="nav-link">Work Experience</a>
+            <a href="page5.html" class="nav-link">Goals & Plans</a>
+        </div>
+
+        <div class="tab-panel">
+            <h2>Home Page</h2>
+            <p style="font-size: 1.1rem; margin-bottom: 25px;">Welcome to my personal portfolio space. I am currently studying Telecommunications and Networking, focusing on ICT and software-hardware integration.</p>
+            
+            <h3>Basic Information</h3>
+            <div class="info-grid">
+                <div class="info-card"><strong>Name:</strong> So Cheuk Hang (Thomas)</div>
+                <div class="info-card"><strong>Programme of Study:</strong> Higher Diploma in Telecommunications and Networking</div>
+                <div class="info-card"><strong>Year of Birth:</strong> 2006</div>
+                <div class="info-card"><strong>Residence:</strong> Yuen Long, New Territories, Hong Kong</div>
+            </div>
+
+            <h3>Contact Information</h3>
+            <div class="info-grid">
+                <div class="info-card"><strong>Phone:</strong> (852) 9519 1388</div>
+                <div class="info-card"><strong>Email:</strong> thomasso2006@gmail.com</div>
+                <div class="info-card"><strong>LinkedIn:</strong> linkedin.com/in/donutcaneat</div>
+            </div>
+
+            <div class="links-section">
+                <h3>Related Certificates & Documents</h3>
+                <p>Please feel free to access my academic credentials via the cloud links below:</p>
+                <a href="https://drive.google.com/file/d/1bW5NxzUAuoHdDPCVaUvbTdU6gtGAB6z7/view?usp=sharing" target="_blank">🔗 Year 1 Semester 1 Transcript (Google Drive)</a>
+                <a href="https://drive.google.com/file/d/1JrLJVjjjVUyJpdZvwRRVoQOaYNvBHCPh/view?usp=sharing" target="_blank">🔗 Microsoft Word Certificate (Google Drive)</a>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

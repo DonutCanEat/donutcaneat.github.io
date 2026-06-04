@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>So Cheuk Hang - About Me</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f9;
+            color: #333333;
+            line-height: 1.6;
+            padding-bottom: 50px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px 20px 20px;
+            background: linear-gradient(135deg, #e0eafc, #cfdef3);
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            color: #2c3e50;
+            margin-bottom: 5px;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #566573;
+            font-weight: 500;
+        }
+
+        .nav-bar {
+            display: flex;
+            justify-content: center;
+            background-color: #ffffff;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+            margin-bottom: 30px;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .nav-link {
+            padding: 12px 24px;
+            background-color: #f8f9fa;
+            color: #5a6b7c;
+            font-weight: 600;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: 1px solid #e2e8f0;
+            text-align: center;
+        }
+
+        .nav-link:hover {
+            background-color: #e2e8f0;
+            color: #2c3e50;
+        }
+
+        .nav-link.active {
+            background-color: #3498db;
+            color: #ffffff;
+            border-color: #3498db;
+            box-shadow: 0 4px 10px rgba(52, 152, 219, 0.3);
+        }
+
+        .tab-panel {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.04);
+            border: 1px solid #eef2f5;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .tab-panel {
+            animation: fadeIn 0.5s ease;
+        }
+
+        h2 {
+            color: #2c3e50;
+            font-size: 1.6rem;
+            margin-bottom: 25px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #eaf2f8;
+            position: relative;
+        }
+        
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -3px;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background-color: #3498db;
+        }
+
+        h3 {
+            color: #34495e;
+            font-size: 1.25rem;
+            margin-top: 20px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: #555555;
+        }
+
+        ul {
+            list-style-type: none;
+            margin-bottom: 20px;
+        }
+
+        ul li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 10px;
+            color: #555555;
+        }
+
+        ul li::before {
+            content: "•";
+            color: #3498db;
+            font-weight: bold;
+            font-size: 1.2rem;
+            position: absolute;
+            left: 0;
+            top: -2px;
+        }
+
+        .info-grid {
+            display: block;
+        }
+
+        .info-card {
+            background-color: #fcfdfd;
+            border-left: 4px solid #3498db;
+            padding: 15px 20px;
+            margin-bottom: 15px;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .info-card strong {
+            color: #2c3e50;
+            display: inline-block;
+            width: 120px;
+        }
+
+        @media (max-width: 600px) {
+            .nav-bar {
+                flex-direction: column;
+            }
+            .nav-link {
+                width: 100%;
+            }
+            .tab-panel {
+                padding: 20px;
+            }
+            .info-card strong {
+                display: block;
+                width: auto;
+                margin-bottom: 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <header>
+            <h1>So Cheuk Hang</h1>
+            <p>Telecommunications & Networking Professional | Personal Portfolio & Planning Platform</p>
+        </header>
+
+        <div class="nav-bar">
+            <a href="page1.html" class="nav-link">Home / Personal Info</a>
+            <a href="page2.html" class="nav-link active">About Me</a>
+            <a href="page3.html" class="nav-link">Education</a>
+            <a href="page4.html" class="nav-link">Work Experience</a>
+            <a href="page5.html" class="nav-link">Goals & Plans</a>
+        </div>
+
+        <div class="tab-panel">
+            <h2>About Me</h2>
+            <p>I am a disciplined, responsible, and technically-minded student. I have built a very solid foundation in software and hardware integration. Whether working independently on technical research or collaborating within a team, I always strive for excellence.</p>
+            
+            <h3>Core Traits & Strengths</h3>
+            <ul>
+                <li><strong>Structured Planning:</strong> I am accustomed to creating clear, well-organized plans to achieve goals step by step, ensuring each step is precise and efficient.</li>
+                <li><strong>Excellent Team Leader:</strong> I possess strong communication and coordination skills, and I am good at uniting team members. My teammates are always willing to cooperate with me to complete various projects efficiently.</li>
+                <li><strong>Helpful & Responsible:</strong> I maintain a strong sense of responsibility within the group. I enjoy helping others solve problems and grow together.</li>
+            </ul>
+
+            <h3>Personal Interests</h3>
+            <ul>
+                <li><strong>Technology & Development:</strong> Programming (proficient in Python, Java), computer hardware assembly, 3D modeling.</li>
+                <li><strong>Sports:</strong> I love playing table tennis, which has cultivated quick reflexes and perseverance.</li>
+                <li><strong>Leisure & Entertainment:</strong> I enjoy video games, especially role-playing games (RPG) and gacha games.</li>
+            </ul>
+        </div>
+
+    </div>
+
+</body>
+</html>

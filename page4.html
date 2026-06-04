@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>So Cheuk Hang - Work Experience</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f9;
+            color: #333333;
+            line-height: 1.6;
+            padding-bottom: 50px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px 20px 20px;
+            background: linear-gradient(135deg, #e0eafc, #cfdef3);
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            color: #2c3e50;
+            margin-bottom: 5px;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #566573;
+            font-weight: 500;
+        }
+
+        .nav-bar {
+            display: flex;
+            justify-content: center;
+            background-color: #ffffff;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+            margin-bottom: 30px;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .nav-link {
+            padding: 12px 24px;
+            background-color: #f8f9fa;
+            color: #5a6b7c;
+            font-weight: 600;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: 1px solid #e2e8f0;
+            text-align: center;
+        }
+
+        .nav-link:hover {
+            background-color: #e2e8f0;
+            color: #2c3e50;
+        }
+
+        .nav-link.active {
+            background-color: #3498db;
+            color: #ffffff;
+            border-color: #3498db;
+            box-shadow: 0 4px 10px rgba(52, 152, 219, 0.3);
+        }
+
+        .tab-panel {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.04);
+            border: 1px solid #eef2f5;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .tab-panel {
+            animation: fadeIn 0.5s ease;
+        }
+
+        h2 {
+            color: #2c3e50;
+            font-size: 1.6rem;
+            margin-bottom: 25px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #eaf2f8;
+            position: relative;
+        }
+        
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -3px;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background-color: #3498db;
+        }
+
+        h3 {
+            color: #34495e;
+            font-size: 1.25rem;
+            margin-top: 20px;
+            margin-bottom: 15px;
+        }
+
+        h4 {
+            color: #2c3e50;
+            margin: 15px 0 10px 0;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: #555555;
+        }
+
+        ul {
+            list-style-type: none;
+            margin-bottom: 20px;
+        }
+
+        ul li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 10px;
+            color: #555555;
+        }
+
+        ul li::before {
+            content: "•";
+            color: #3498db;
+            font-weight: bold;
+            font-size: 1.2rem;
+            position: absolute;
+            left: 0;
+            top: -2px;
+        }
+
+        .experience-block {
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px dashed #e2e8f0;
+        }
+
+        .experience-block:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .time-badge {
+            display: inline-block;
+            background-color: #e8f4fd;
+            color: #2980b9;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        em {
+            color: #777;
+        }
+
+        @media (max-width: 600px) {
+            .nav-bar {
+                flex-direction: column;
+            }
+            .nav-link {
+                width: 100%;
+            }
+            .tab-panel {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <header>
+            <h1>So Cheuk Hang</h1>
+            <p>Telecommunications & Networking Professional | Personal Portfolio & Planning Platform</p>
+        </header>
+
+        <div class="nav-bar">
+            <a href="page1.html" class="nav-link">Home / Personal Info</a>
+            <a href="page2.html" class="nav-link">About Me</a>
+            <a href="page3.html" class="nav-link">Education</a>
+            <a href="page4.html" class="nav-link active">Work Experience</a>
+            <a href="page5.html" class="nav-link">Goals & Plans</a>
+        </div>
+
+        <div class="tab-panel">
+            <h2>Work Experience</h2>
+            
+            <div class="experience-block">
+                <div class="time-badge">July 2025 – March 2026 / Present</div>
+                <h3>Part-time Waiter</h3>
+                <p><strong>Yoho Clubhouse Cafe, Yuen Long</strong></p>
+                
+                <h4>Key Responsibilities & Daily Tasks:</h4>
+                <ul>
+                    <li><strong>Customer Service & Reception:</strong> Responsible for warmly welcoming guests, efficiently managing and assigning seating, presenting menus clearly, and proactively addressing customer inquiries or special requests to ensure a highly satisfactory dining experience.</li>
+                    <li><strong>On-site Environment & Hygiene Maintenance:</strong> Carefully prepared and maintained the cleanliness and presentation of the dining area (including setting tables, cleaning the environment, restocking condiments, etc.), strictly adhering to food safety and high-standard hygiene protocols in daily operations.</li>
+                </ul>
+                <p><em>* This work experience greatly enhanced my ability to handle pressure, adapt quickly, and collaborate effectively as part of a team in a fast-paced environment.</em></p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
